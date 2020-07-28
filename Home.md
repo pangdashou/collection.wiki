@@ -34,3 +34,7 @@ https://blog.csdn.net/ThinkWon/article/details/104778621
 
 多线程读取文件
 https://github.com/yongzhidai/ToolClass/tree/master/src/main/java/cn/dyz/tools/file
+
+一个无锁高性能的线程间消息传递的框架disruptor
+https://www.cnblogs.com/sanzao/p/11164967.html
+
