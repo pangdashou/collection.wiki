@@ -31,3 +31,6 @@ https://blog.csdn.net/ThinkWon/article/details/104778621
 1. 17	ZooKeeper面试题（2020最新版）	https://thinkwon.blog.csdn.net/article/details/104397719
 1. 18	Netty面试题（2020最新版）	https://thinkwon.blog.csdn.net/article/details/104391081
 1. 19	架构设计&分布式&数据结构与算法面试题（2020最新版）	https://thinkwon.blog.csdn.net/article/details/105870730
+
+多线程读取文件
+https://github.com/yongzhidai/ToolClass/tree/master/src/main/java/cn/dyz/tools/file
