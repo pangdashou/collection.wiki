@@ -37,4 +37,6 @@ https://github.com/yongzhidai/ToolClass/tree/master/src/main/java/cn/dyz/tools/f
 
 一个无锁高性能的线程间消息传递的框架disruptor
 https://www.cnblogs.com/sanzao/p/11164967.html
+领域对象
+https://www.cnblogs.com/hafiz/p/9388334.html
 
