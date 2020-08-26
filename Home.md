@@ -41,5 +41,7 @@ https://www.cnblogs.com/sanzao/p/11164967.html
 领域对象
 https://www.cnblogs.com/hafiz/p/9388334.html
 
-线上编辑器组件
-ACE editor
+线上编辑器组件  
+ACE editor  
+guava 逻辑计算组件  
+aviator  
