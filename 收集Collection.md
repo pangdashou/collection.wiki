@@ -40,3 +40,8 @@
                 }
             })(window)
 ```
+GIT代码行数统计  
+```
+git log --format='%aN' --after="2020-08-01 00:00:00" --before="2020-09-01 00:00:00" | sort -u | while read name; do echo -en "$name\t";  git log   --after="2020-08-01 00:00:00" --before="2020-09-01 00:00:00" --author="$name" --pretty=tformat: --numstat | awk '{ add += $1; subs += $2; loc += $1 + $2 } END { printf "added lines: %s, removed lines: %s, total lines: %s\n", add, subs, loc }' -; done
+```
+
