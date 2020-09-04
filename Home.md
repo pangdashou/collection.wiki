@@ -45,3 +45,5 @@ https://www.cnblogs.com/hafiz/p/9388334.html
 ACE editor  
 guava 逻辑计算组件  
 aviator  
+Flink实时数据仓库架构设计  
+https://developer.aliyun.com/article/771440?spm=a2c6h.12883283.1362933.7.5f1f201ccPoChV  
