@@ -1,3 +1,4 @@
+https://dev.mysql.com/downloads/mysql/ 下载  
 ### 常用索引
 
 https://blog.csdn.net/ThinkWon/article/details/104778621
